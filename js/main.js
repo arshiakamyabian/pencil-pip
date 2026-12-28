@@ -13,7 +13,6 @@ const player = new Player(document.querySelector('#lesson'), {
 });
 const home = new Home({ lessons: LESSONS, onOpen: lesson => player.open(lesson) });
 home.begin();
-[...LESSONS.flatMap(l => player.clipUrls(l)), ...HOME_CLIPS].forEach(url => voice.load(url));
 
 // sound on or off
 const sound = document.querySelector('#sound');

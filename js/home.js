@@ -103,6 +103,7 @@ export class Home {
     this.level = n;
     const { lessons, ready } = levels(this.lessons)[n - 1];
     document.querySelector('#level-pencils').innerHTML = pencils(n);
+    lessons.forEach(l => voice.load(`${l.voice}${l.scenes[0].clip}.mp3`));       // ready before she taps
     this.cards.replaceChildren(...lessons.map(lesson => {
       const card = document.createElement('button'), mark = progress.mark(lesson.id);
       card.className = 'card';

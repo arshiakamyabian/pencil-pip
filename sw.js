@@ -11,13 +11,17 @@ const SHELL = ['./', 'index.html', 'style.css', 'manifest.webmanifest',
 // Take over at once, then the page asks for everything to be saved.
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
-// one by one: a voice clip that does not exist yet is simply skipped
+// two at a time, so a lesson that is being opened comes first; a voice clip that does not exist yet is skipped
 self.addEventListener('message', e => e.waitUntil((async () => {
   const cache = await caches.open(CACHE);
-  await Promise.all([...SHELL, ...e.data].map(async u => {
-    const r = await fetch(u, { cache: 'no-cache' }).catch(() => null);
-    if (r?.status === 200) await cache.put(u, r);
-  }));
+  const rest = [...SHELL, ...e.data];
+  const next = async () => {
+    for (let u; (u = rest.shift());) {
+      const r = await fetch(u, { cache: 'no-cache', priority: 'low' }).catch(() => null);
+      if (r?.status === 200) await cache.put(u, r);
+    }
+  };
+  await Promise.all([next(), next()]);
 })()));
 const isClip = url => /\/assets\/voice\//.test(url);
 const none = () => new Response(null, { status: 204 });

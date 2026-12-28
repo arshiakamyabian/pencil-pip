@@ -45,9 +45,16 @@ export function load(url, lookAgain = false) {
   return clips.get(url);
 }
 
+// The clips of one lesson, in the order she hears them, two at a time: the first line must not wait for the others.
+export function loadInOrder(urls) {
+  const rest = [...urls];
+  const next = async () => { while (rest.length) await load(rest.shift(), true); };
+  next(); next();
+}
+
 async function decoded(url) {
   if (!url || !ctx) return null;
-  const data = await Promise.race([load(url), new Promise(r => setTimeout(r, 4000, null))]);
+  const data = await Promise.race([load(url), new Promise(r => setTimeout(r, 12000, null))]);
   if (!data || data instanceof AudioBuffer) return data;
   // the callback form also works in older Safari
   const buffer = await new Promise(res => ctx.decodeAudioData(data.slice(0), res, () => res(null)));

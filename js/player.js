@@ -65,7 +65,7 @@ export class Player {
     this.ui.bar.replaceChildren(...parts);
     parts.find(e => 'color' in e.dataset)?.insertAdjacentHTML('beforebegin', '<svg viewBox="0 0 24 24"><path d="M4 20l1.200-4.800L16.500 4a2.400 2.400 0 0 1 3.500 3.500L8.800 18.800z"/></svg>');
     this.saved = [{ ink: [], rubbed: [], desk: lesson.scenes[0].actions[0].do === 'desk' ? 'wood' : null, zoom: 1, dots: null, flat: false, color: null, colored: [] }];
-    this.clipUrls(lesson).forEach(url => voice.load(url, true));
+    voice.loadInOrder(this.clipUrls(lesson));
     const token = this.token = {};
     this.picture ??= {};
     this.picture[lesson.id] ??= await fetch(lesson.picture).then(r => r.text());
