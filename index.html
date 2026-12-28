@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pencil Pip</title>
+<meta name="description" content="Draw along with a kind teacher's hand, on real paper.">
+<meta name="theme-color" content="#E2BE92">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pencil Pip">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<div id="app">
+
+<main id="home">
+  <h1>Pencil Pip</h1>
+  <div id="path">
+    <svg class="trail" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 21C8 27 12 27 18 20S34 4 50 11S72 27 82 18S94 6 100 9"/></svg>
+    <div id="areas"></div>
+  </div>
+</main>
+
+<section id="level" aria-label="Drawings" hidden>
+  <button id="level-back" class="small" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg></button>
+  <div id="level-pencils"></div>
+  <div id="cards"></div>
+  <button id="next-level"><span>Next level</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+</section>
+
+<section id="start" aria-label="Choose where to start" hidden>
+  <button id="start-close" class="small" aria-label="Close" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <h1>Which one can you draw?</h1>
+  <div id="choices"></div>
+</section>
+
+<section id="lesson" aria-label="Drawing lesson" hidden>
+  <div id="paper">
+    <canvas id="colors" aria-hidden="true"></canvas><canvas id="color-now" aria-hidden="true"></canvas>
+    <svg id="page" aria-hidden="true"></svg>
+    <div id="hands" aria-hidden="true"><svg id="marks"></svg></div>
+    <div class="shade"></div>
+  </div>
+  <div id="notes"></div>
+  <p id="words" aria-live="polite"></p>
+
+  <button id="close" class="small" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button id="sound" class="small" aria-label="Turn sound off" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500l4.500 4v-13l-4.500 4z"/><path class="on" d="M15.500 9q2 3 0 6M18 6.500q4 5.500 0 11"/><path class="off" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
+
+  <div id="side">
+    <button id="next" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span>Continue</span></button>
+    <button id="again"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.300-5.200M7.500 3v4h4"/><path class="fill" d="M10.500 9.300v5.400l4.300-2.700z"/></svg><span>Watch again</span></button>
+    <button id="enough" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.500l5.500 5.500L20 7"/></svg><span>I am finished</span></button>
+    <div id="finish" hidden>
+      <button id="onward"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span></span></button>
+      <button id="redraw"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19l1-4L16.500 4.500l3 3L9 18z M14 7l3 3"/></svg><span>Draw again</span></button>
+      <button id="home-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.500L12 5l8 6.500M6.500 10v9h11v-9M10.500 19v-5h3v5"/></svg><span>Home</span></button>
+    </div>
+  </div>
+  <div id="progress" aria-hidden="true"></div>
+  <div id="turn" role="img" aria-label="Please turn your phone sideways"><svg viewBox="0 0 300 300"><path class="arrow" d="M58 118A104 104 0 0 1 150 46M150 46l-22-16M150 46l-20 20"/><g class="phone"><rect x="98" y="62" width="104" height="190" rx="18"/><path d="M138 78h24"/><g class="cat"><path d="M120 158q0-34 30-34t30 34q0 34-30 34t-30-34M124 142l2-28 18 12M176 142l-2-28-18 12M140 158v.1M160 158v.1M144 172q6 6 12 0"/></g></g></svg></div>
+</section>
+</div>
+</body>
+</html>

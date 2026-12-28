@@ -1,0 +1,16 @@
+{
+  "name": "Pencil Pip",
+  "short_name": "Pencil Pip",
+  "description": "Draw along with a kind teacher's hand, on real paper.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#E2BE92",
+  "theme_color": "#E2BE92",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

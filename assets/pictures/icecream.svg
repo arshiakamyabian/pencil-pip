@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="384 60 1152 950.4">
+<defs><pattern id="p0" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-58)"><rect width="28" height="28" fill="#f6b1c8"/><path d="M0 14H28" stroke="#F28FB0" stroke-width="20.72"/></pattern><clipPath id="c0"><path d="M700 470 C700 180 1220 180 1220 470 Z"/></clipPath><pattern id="p1" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-58)"><rect width="28" height="28" fill="#e4c094"/><path d="M0 14H28" stroke="#D9A566" stroke-width="20.72"/></pattern><clipPath id="c1"><path d="M740 470 L960 960 L1180 470 Z"/></clipPath><pattern id="p2" width="15" height="15" patternUnits="userSpaceOnUse" patternTransform="rotate(-58)"><rect width="15" height="15" fill="#ed7f82"/><path d="M0 7.5H15" stroke="#E5484D" stroke-width="11.1"/></pattern><clipPath id="c2"><path d="M960 177 C939.01 177 922 194.01 922 215 C922 235.99 939.01 253 960 253 C980.99 253 998 235.99 998 215 C998 194.01 980.99 177 960 177 Z"/></clipPath></defs>
+<g id="paint">
+<g clip-path="url(#c0)"><path d="M700 470 C700 180 1220 180 1220 470 Z" fill="url(#p0)" stroke="#F28FB0" stroke-width="30"/></g>
+<g clip-path="url(#c1)"><path d="M740 470 L960 960 L1180 470 Z" fill="url(#p1)" stroke="#D9A566" stroke-width="30"/></g>
+<g clip-path="url(#c2)"><path d="M960 177 C939.01 177 922 194.01 922 215 C922 235.99 939.01 253 960 253 C980.99 253 998 235.99 998 215 C998 194.01 980.99 177 960 177 Z" fill="url(#p2)" stroke="#E5484D" stroke-width="16"/><path d="M947 193 C942.03 193 938 197.03 938 202 C938 206.97 942.03 211 947 211 C951.97 211 956 206.97 956 202 C956 197.03 951.97 193 947 193" fill="#FFFDF9"/></g>
+</g>
+<g id="lines" fill="none" stroke="#4A4A4A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M700 470 C700 180 1220 180 1220 470"/>
+<path d="M700 470 L1220 470"/>
+<path d="M740 470 L960 960 L1180 470"/>
+<path d="M850 470 L1040 780"/>
+<path d="M1070 470 L880 780"/>
+<path d="M960 177 C939.01 177 922 194.01 922 215 C922 235.99 939.01 253 960 253 C980.99 253 998 235.99 998 215 C998 194.01 980.99 177 960 177"/>
+<path d="M960 177 C965 140 985 120 1010 110"/>
+</g></svg>
